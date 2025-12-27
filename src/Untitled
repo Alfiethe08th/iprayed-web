@@ -1,0 +1,16 @@
+:root {
+  --bg: #fdf6f8;
+  --card: #ffffff;
+  --primary: #f3b6c6;
+  --secondary: #f8dce3;
+  --text: #3a3a3a;
+  --muted: #8a8a8a;
+  --radius: 18px;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}

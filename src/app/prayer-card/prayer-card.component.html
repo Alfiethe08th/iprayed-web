@@ -1,0 +1,16 @@
+<div class="card">
+    <h3>{{ prayer.name }}</h3>
+
+    <div class="stats">
+      <span>👥 {{ prayer.peopleCount | number }}</span>
+      <span>🔢 {{ prayer.totalCount | number }}</span>
+      <span>🌍 {{ prayer.countries.length }} countries</span>
+    </div>
+
+    <details>
+      <summary>View countries</summary>
+      <div class="country" *ngFor="let c of prayer.countries">
+        {{ c.country }} — {{ c.count | number }}
+      </div>
+    </details>
+  </div>
